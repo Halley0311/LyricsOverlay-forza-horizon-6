@@ -15,6 +15,7 @@
   <h3 align="center">其實是為了玩遊戲聽音樂看mv學語言又不想花錢買做的 — 桌面極簡歌詞秀 🎵✨</h3>
   <p align="center">
     Windows 桌面極簡雙行歌詞懸浮掛件，專為 Windows 版 Apple Music 與 YouTube Music 官方應用程式設計。
+    也可以當作youtube影片的懸浮視窗播放器 
   </p>
 </p>
 
